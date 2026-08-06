@@ -1,0 +1,2135 @@
+<!DOCTYPE html>
+<html lang="en-ZA">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex,nofollow">
+  <meta name="theme-color" content="#4d2b3d">
+  <meta name="description" content="A private concept website for Shear Sensations, a ladies-only, appointment-based hair, nail and beauty destination in Northdale, Pietermaritzburg.">
+  <meta property="og:title" content="Shear Sensations | Northdale">
+  <meta property="og:description" content="Beauty and self-care, all in one place. Book an appointment with Shear Sensations in Northdale.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://khedundigital.github.io/shear-sensations-demo/">
+  <link rel="canonical" href="https://khedundigital.github.io/shear-sensations-demo/">
+  <title>Shear Sensations | Beauty &amp; Self-Care in Northdale</title>
+
+  <style>
+    :root {
+      --ivory: #f6f0e7;
+      --ivory-deep: #eee3d5;
+      --paper: #fffdf9;
+      --plum: #72475f;
+      --plum-deep: #4d2b3d;
+      --plum-soft: #b993a6;
+      --charcoal: #292527;
+      --muted: #6f676a;
+      --gold: #b8965e;
+      --gold-pale: #dcc8a4;
+      --line: rgba(77, 43, 61, 0.16);
+      --shadow: 0 24px 70px rgba(57, 36, 45, 0.12);
+      --radius-sm: 14px;
+      --radius: 24px;
+      --radius-lg: 42px;
+      --serif: Iowan Old Style, Baskerville, "Times New Roman", Times, serif;
+      --sans: Inter, ui-sans-serif, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+      --max: 1180px;
+    }
+
+    *,
+    *::before,
+    *::after {
+      box-sizing: border-box;
+    }
+
+    html {
+      scroll-behavior: smooth;
+      scroll-padding-top: 94px;
+    }
+
+    body {
+      margin: 0;
+      color: var(--charcoal);
+      background: var(--ivory);
+      font-family: var(--sans);
+      font-size: 16px;
+      line-height: 1.65;
+      -webkit-font-smoothing: antialiased;
+      text-rendering: optimizeLegibility;
+    }
+
+    body::before {
+      position: fixed;
+      z-index: -1;
+      inset: 0;
+      background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='120' height='120' viewBox='0 0 120 120'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.78' numOctaves='2' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)' opacity='.035'/%3E%3C/svg%3E");
+      content: "";
+      pointer-events: none;
+    }
+
+    a {
+      color: inherit;
+      text-decoration-thickness: 1px;
+      text-underline-offset: 0.2em;
+    }
+
+    button,
+    a {
+      -webkit-tap-highlight-color: transparent;
+    }
+
+    button,
+    input,
+    textarea,
+    select {
+      font: inherit;
+    }
+
+    :focus-visible {
+      outline: 3px solid var(--gold);
+      outline-offset: 4px;
+    }
+
+    .skip-link {
+      position: fixed;
+      z-index: 1000;
+      top: 12px;
+      left: 12px;
+      padding: 10px 16px;
+      border-radius: 999px;
+      color: #fff;
+      background: var(--plum-deep);
+      transform: translateY(-150%);
+      transition: transform 160ms ease;
+    }
+
+    .skip-link:focus {
+      transform: translateY(0);
+    }
+
+    .container {
+      width: min(calc(100% - 40px), var(--max));
+      margin-inline: auto;
+    }
+
+    .section {
+      padding: 92px 0;
+    }
+
+    .section--paper {
+      background: var(--paper);
+    }
+
+    .eyebrow {
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+      margin: 0 0 18px;
+      color: var(--plum);
+      font-size: 0.73rem;
+      font-weight: 750;
+      letter-spacing: 0.16em;
+      line-height: 1.3;
+      text-transform: uppercase;
+    }
+
+    .eyebrow::before {
+      width: 28px;
+      height: 1px;
+      background: var(--gold);
+      content: "";
+    }
+
+    h1,
+    h2,
+    h3,
+    p {
+      margin-top: 0;
+    }
+
+    h1,
+    h2,
+    h3 {
+      text-wrap: balance;
+    }
+
+    h1,
+    h2 {
+      font-family: var(--serif);
+      font-weight: 500;
+      letter-spacing: -0.035em;
+      line-height: 0.98;
+    }
+
+    h1 {
+      max-width: 760px;
+      margin-bottom: 26px;
+      font-size: clamp(3.15rem, 11.5vw, 7.5rem);
+    }
+
+    h2 {
+      margin-bottom: 22px;
+      font-size: clamp(2.4rem, 6vw, 4.8rem);
+    }
+
+    h3 {
+      margin-bottom: 10px;
+      font-family: var(--serif);
+      font-size: 1.55rem;
+      font-weight: 500;
+      line-height: 1.15;
+    }
+
+    .lead {
+      max-width: 630px;
+      color: var(--muted);
+      font-size: clamp(1.04rem, 2vw, 1.2rem);
+    }
+
+    .section-head {
+      display: grid;
+      gap: 26px;
+      margin-bottom: 52px;
+    }
+
+    .section-head h2 {
+      max-width: 800px;
+      margin-bottom: 0;
+    }
+
+    .section-head .lead {
+      margin-bottom: 0;
+    }
+
+    .button-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px;
+      margin-top: 34px;
+    }
+
+    .button {
+      display: inline-flex;
+      min-height: 52px;
+      align-items: center;
+      justify-content: center;
+      gap: 10px;
+      padding: 12px 21px;
+      border: 1px solid transparent;
+      border-radius: 999px;
+      font-size: 0.84rem;
+      font-weight: 750;
+      letter-spacing: 0.055em;
+      line-height: 1;
+      text-decoration: none;
+      text-transform: uppercase;
+      transition: color 180ms ease, background-color 180ms ease, border-color 180ms ease, transform 180ms ease;
+    }
+
+    .button:hover {
+      transform: translateY(-2px);
+    }
+
+    .button--primary {
+      color: #fff;
+      background: var(--plum-deep);
+    }
+
+    .button--primary:hover {
+      background: #351b28;
+    }
+
+    .button--outline {
+      border-color: rgba(41, 37, 39, 0.35);
+      color: var(--charcoal);
+      background: transparent;
+    }
+
+    .button--outline:hover {
+      border-color: var(--plum);
+      background: rgba(255, 255, 255, 0.55);
+    }
+
+    .button--light {
+      color: var(--plum-deep);
+      background: var(--paper);
+    }
+
+    .button--light:hover {
+      background: var(--ivory-deep);
+    }
+
+    .button svg {
+      width: 16px;
+      height: 16px;
+      flex: 0 0 auto;
+    }
+
+    /* Header */
+    .site-header {
+      position: sticky;
+      z-index: 100;
+      top: 0;
+      border-bottom: 1px solid transparent;
+      background: rgba(246, 240, 231, 0.91);
+      backdrop-filter: blur(16px);
+      -webkit-backdrop-filter: blur(16px);
+    }
+
+    .site-header.is-scrolled {
+      border-bottom-color: var(--line);
+    }
+
+    .nav {
+      display: flex;
+      min-height: 76px;
+      align-items: center;
+      justify-content: space-between;
+      gap: 18px;
+    }
+
+    .brand {
+      display: inline-flex;
+      align-items: center;
+      gap: 11px;
+      font-size: 0.78rem;
+      font-weight: 750;
+      letter-spacing: 0.13em;
+      line-height: 1.15;
+      text-decoration: none;
+      text-transform: uppercase;
+    }
+
+    .brand-mark {
+      display: grid;
+      width: 43px;
+      height: 43px;
+      place-items: center;
+      border: 1px solid var(--gold);
+      border-radius: 50%;
+      color: var(--plum-deep);
+      font-family: var(--serif);
+      font-size: 1.12rem;
+      font-style: italic;
+      font-weight: 600;
+      letter-spacing: -0.08em;
+    }
+
+    .nav-links {
+      display: flex;
+      align-items: center;
+      gap: 28px;
+    }
+
+    .nav-links a:not(.button) {
+      color: #50494c;
+      font-size: 0.81rem;
+      font-weight: 700;
+      letter-spacing: 0.06em;
+      text-decoration: none;
+      text-transform: uppercase;
+    }
+
+    .nav-links a:not(.button):hover {
+      color: var(--plum);
+    }
+
+    .menu-button {
+      display: none;
+      width: 46px;
+      height: 46px;
+      padding: 0;
+      border: 1px solid var(--line);
+      border-radius: 50%;
+      color: var(--charcoal);
+      background: transparent;
+      cursor: pointer;
+    }
+
+    .menu-button svg {
+      width: 21px;
+      height: 21px;
+    }
+
+    /* Hero */
+    .hero {
+      position: relative;
+      overflow: clip;
+      padding: 56px 0 68px;
+    }
+
+    .hero::after {
+      position: absolute;
+      z-index: -1;
+      top: -30%;
+      right: -16%;
+      width: 58vw;
+      height: 58vw;
+      border: 1px solid rgba(184, 150, 94, 0.2);
+      border-radius: 50%;
+      content: "";
+    }
+
+    .hero-grid {
+      display: grid;
+      align-items: center;
+      gap: 50px;
+    }
+
+    .hero-copy {
+      position: relative;
+      z-index: 2;
+    }
+
+    .hero-copy .lead {
+      max-width: 570px;
+    }
+
+    .hero-note {
+      display: flex;
+      max-width: 500px;
+      align-items: center;
+      gap: 12px;
+      margin-top: 27px;
+      color: var(--muted);
+      font-size: 0.82rem;
+    }
+
+    .hero-note::before {
+      width: 38px;
+      height: 1px;
+      flex: 0 0 auto;
+      background: var(--gold);
+      content: "";
+    }
+
+    .hero-art {
+      position: relative;
+      min-height: 530px;
+      isolation: isolate;
+    }
+
+    .hero-frame {
+      position: absolute;
+      inset: 20px 0 32px 9%;
+      overflow: hidden;
+      border: 1px solid rgba(255, 255, 255, 0.62);
+      border-radius: 49% 49% 28px 28px;
+      background:
+        radial-gradient(circle at 35% 25%, rgba(255, 255, 255, 0.86) 0 6%, transparent 6.4%),
+        radial-gradient(circle at 56% 35%, rgba(255, 255, 255, 0.38) 0 19%, transparent 19.5%),
+        linear-gradient(145deg, #d7b8c4 0%, #81556d 53%, #3f2432 100%);
+      box-shadow: var(--shadow);
+    }
+
+    .hero-frame::before {
+      position: absolute;
+      right: -24%;
+      bottom: -4%;
+      width: 92%;
+      height: 78%;
+      border: 1px solid rgba(255, 255, 255, 0.38);
+      border-radius: 50% 0 0 0;
+      background:
+        linear-gradient(135deg, transparent 42%, rgba(255, 255, 255, 0.22) 42% 43%, transparent 43%),
+        rgba(255, 255, 255, 0.06);
+      content: "";
+      transform: rotate(-8deg);
+    }
+
+    .hero-frame::after {
+      position: absolute;
+      top: 16%;
+      left: 19%;
+      width: 50%;
+      height: 60%;
+      border-radius: 48% 52% 48% 52%;
+      background:
+        radial-gradient(circle at 50% 30%, #e6cdbf 0 20%, transparent 20.5%),
+        radial-gradient(ellipse at 50% 95%, rgba(246, 240, 231, 0.6) 0 40%, transparent 40.5%);
+      content: "";
+      opacity: 0.62;
+      filter: blur(1px);
+    }
+
+    .art-label {
+      position: absolute;
+      right: 18px;
+      bottom: 18px;
+      left: 18px;
+      z-index: 2;
+      padding: 14px 16px;
+      border: 1px solid rgba(255, 255, 255, 0.28);
+      border-radius: 14px;
+      color: rgba(255, 255, 255, 0.91);
+      background: rgba(45, 25, 35, 0.56);
+      font-size: 0.74rem;
+      font-weight: 700;
+      letter-spacing: 0.1em;
+      text-align: center;
+      text-transform: uppercase;
+      backdrop-filter: blur(8px);
+    }
+
+    .hero-card {
+      position: absolute;
+      z-index: 3;
+      bottom: 0;
+      left: 0;
+      width: min(245px, 62%);
+      padding: 22px;
+      border: 1px solid rgba(255, 255, 255, 0.65);
+      border-radius: 22px;
+      background: rgba(255, 253, 249, 0.93);
+      box-shadow: 0 20px 54px rgba(45, 28, 37, 0.14);
+      backdrop-filter: blur(9px);
+    }
+
+    .hero-card span {
+      display: block;
+      color: var(--plum);
+      font-size: 0.7rem;
+      font-weight: 750;
+      letter-spacing: 0.14em;
+      text-transform: uppercase;
+    }
+
+    .hero-card strong {
+      display: block;
+      margin-top: 6px;
+      font-family: var(--serif);
+      font-size: 1.55rem;
+      font-weight: 500;
+      line-height: 1.12;
+    }
+
+    .hero-seal {
+      position: absolute;
+      z-index: 3;
+      top: 0;
+      right: -3px;
+      display: grid;
+      width: 106px;
+      height: 106px;
+      place-items: center;
+      border: 1px solid var(--gold);
+      border-radius: 50%;
+      color: var(--plum-deep);
+      background: var(--ivory);
+      font-family: var(--serif);
+      font-size: 1rem;
+      font-style: italic;
+      line-height: 1.15;
+      text-align: center;
+      transform: rotate(6deg);
+    }
+
+    /* Trust */
+    .trust {
+      border-top: 1px solid var(--line);
+      border-bottom: 1px solid var(--line);
+      background: rgba(255, 253, 249, 0.56);
+    }
+
+    .trust-grid {
+      display: grid;
+    }
+
+    .trust-item {
+      display: flex;
+      min-height: 126px;
+      align-items: center;
+      gap: 16px;
+      padding: 28px 0;
+      border-bottom: 1px solid var(--line);
+    }
+
+    .trust-item:last-child {
+      border-bottom: 0;
+    }
+
+    .trust-icon {
+      display: grid;
+      width: 46px;
+      height: 46px;
+      flex: 0 0 auto;
+      place-items: center;
+      border: 1px solid var(--gold-pale);
+      border-radius: 50%;
+      color: var(--plum);
+    }
+
+    .trust-icon svg {
+      width: 20px;
+      height: 20px;
+    }
+
+    .trust-item strong,
+    .trust-item small {
+      display: block;
+    }
+
+    .trust-item strong {
+      font-family: var(--serif);
+      font-size: 1.25rem;
+      font-weight: 500;
+      line-height: 1.2;
+    }
+
+    .trust-item small {
+      margin-top: 5px;
+      color: var(--muted);
+      font-size: 0.76rem;
+      line-height: 1.4;
+    }
+
+    /* Intro */
+    .intro-grid {
+      display: grid;
+      align-items: start;
+      gap: 38px;
+    }
+
+    .intro-copy h2 {
+      max-width: 760px;
+    }
+
+    .intro-copy p {
+      max-width: 700px;
+      color: var(--muted);
+      font-size: 1.05rem;
+    }
+
+    .editor-note {
+      position: relative;
+      padding: 34px 29px;
+      border: 1px solid var(--line);
+      border-radius: var(--radius);
+      background: rgba(255, 255, 255, 0.44);
+    }
+
+    .editor-note::before {
+      display: block;
+      width: 36px;
+      height: 1px;
+      margin-bottom: 24px;
+      background: var(--gold);
+      content: "";
+    }
+
+    .editor-note p {
+      margin-bottom: 0;
+      font-family: var(--serif);
+      font-size: 1.45rem;
+      font-style: italic;
+      line-height: 1.4;
+    }
+
+    /* Services */
+    .service-grid {
+      display: grid;
+      gap: 14px;
+    }
+
+    .service-card {
+      position: relative;
+      display: flex;
+      min-height: 260px;
+      flex-direction: column;
+      padding: 29px;
+      overflow: hidden;
+      border: 1px solid var(--line);
+      border-radius: var(--radius);
+      background: var(--paper);
+      transition: border-color 180ms ease, box-shadow 180ms ease, transform 180ms ease;
+    }
+
+    .service-card:hover {
+      border-color: rgba(114, 71, 95, 0.4);
+      box-shadow: 0 18px 50px rgba(57, 36, 45, 0.08);
+      transform: translateY(-3px);
+    }
+
+    .service-card::after {
+      position: absolute;
+      top: -65px;
+      right: -65px;
+      width: 150px;
+      height: 150px;
+      border: 1px solid var(--line);
+      border-radius: 50%;
+      content: "";
+    }
+
+    .service-number {
+      margin-bottom: 42px;
+      color: #8a6333;
+      font-family: var(--serif);
+      font-size: 0.94rem;
+      font-style: italic;
+    }
+
+    .service-card p {
+      margin-bottom: 22px;
+      color: var(--muted);
+      font-size: 0.9rem;
+    }
+
+    .service-meta {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      margin-top: auto;
+      color: var(--plum);
+      font-size: 0.67rem;
+      font-weight: 800;
+      letter-spacing: 0.08em;
+      line-height: 1.35;
+      text-transform: uppercase;
+    }
+
+    .service-meta::before {
+      width: 18px;
+      height: 1px;
+      flex: 0 0 auto;
+      background: var(--gold);
+      content: "";
+    }
+
+    .confirmation-panel {
+      display: grid;
+      align-items: center;
+      gap: 22px;
+      margin-top: 22px;
+      padding: 25px 27px;
+      border: 1px solid rgba(184, 150, 94, 0.45);
+      border-radius: var(--radius);
+      background: #f2e8dc;
+    }
+
+    .confirmation-panel p {
+      margin-bottom: 0;
+      color: #5b5054;
+      font-size: 0.9rem;
+    }
+
+    .text-link {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      color: var(--plum-deep);
+      font-size: 0.76rem;
+      font-weight: 800;
+      letter-spacing: 0.07em;
+      text-decoration: none;
+      text-transform: uppercase;
+    }
+
+    .text-link::after {
+      content: "↗";
+      font-size: 1rem;
+      transition: transform 180ms ease;
+    }
+
+    .text-link:hover::after {
+      transform: translate(2px, -2px);
+    }
+
+    /* Team */
+    .team-grid {
+      display: grid;
+      gap: 18px;
+    }
+
+    .profile {
+      overflow: hidden;
+      border: 1px solid var(--line);
+      border-radius: var(--radius);
+      background: var(--ivory);
+    }
+
+    .profile-visual {
+      position: relative;
+      display: grid;
+      min-height: 360px;
+      place-items: center;
+      overflow: hidden;
+      background:
+        radial-gradient(circle at 50% 39%, rgba(255,255,255,0.72) 0 15%, transparent 15.5%),
+        radial-gradient(ellipse at 50% 105%, rgba(78, 44, 61, 0.5) 0 44%, transparent 44.5%),
+        linear-gradient(145deg, #dcc8cf, #a8798f);
+    }
+
+    .profile:nth-child(2) .profile-visual {
+      background:
+        radial-gradient(circle at 50% 39%, rgba(255,255,255,0.68) 0 15%, transparent 15.5%),
+        radial-gradient(ellipse at 50% 105%, rgba(54, 47, 50, 0.53) 0 44%, transparent 44.5%),
+        linear-gradient(145deg, #e4d5c4, #ba9664);
+    }
+
+    .profile:nth-child(3) .profile-visual {
+      background:
+        radial-gradient(circle at 50% 39%, rgba(255,255,255,0.66) 0 15%, transparent 15.5%),
+        radial-gradient(ellipse at 50% 105%, rgba(65, 36, 50, 0.57) 0 44%, transparent 44.5%),
+        linear-gradient(145deg, #c7b3bd, #785168);
+    }
+
+    .profile-visual::before {
+      position: absolute;
+      inset: 18px;
+      border: 1px solid rgba(255,255,255,0.4);
+      border-radius: 50% 50% 18px 18px;
+      content: "";
+    }
+
+    .placeholder-label {
+      position: relative;
+      z-index: 1;
+      max-width: 190px;
+      padding: 13px 16px;
+      border: 1px solid rgba(255,255,255,0.55);
+      border-radius: 999px;
+      color: #fff;
+      background: rgba(52, 33, 42, 0.45);
+      font-size: 0.67rem;
+      font-weight: 800;
+      letter-spacing: 0.1em;
+      line-height: 1.35;
+      text-align: center;
+      text-transform: uppercase;
+      backdrop-filter: blur(6px);
+    }
+
+    .profile-copy {
+      padding: 24px 25px 26px;
+    }
+
+    .profile-copy span {
+      display: block;
+      margin-bottom: 7px;
+      color: var(--plum);
+      font-size: 0.68rem;
+      font-weight: 800;
+      letter-spacing: 0.11em;
+      text-transform: uppercase;
+    }
+
+    .profile-copy h3 {
+      margin-bottom: 7px;
+    }
+
+    .profile-copy p {
+      margin-bottom: 0;
+      color: var(--muted);
+      font-size: 0.86rem;
+    }
+
+    /* Gallery */
+    .gallery-grid {
+      display: grid;
+      gap: 14px;
+    }
+
+    .gallery-card {
+      position: relative;
+      min-height: 340px;
+      overflow: hidden;
+      border-radius: var(--radius);
+      background: var(--plum-soft);
+      isolation: isolate;
+    }
+
+    .gallery-card::before,
+    .gallery-card::after {
+      position: absolute;
+      content: "";
+    }
+
+    .gallery-card::before {
+      z-index: -1;
+      width: 74%;
+      height: 74%;
+      border: 1px solid rgba(255,255,255,0.45);
+      border-radius: 50% 50% 20px 20px;
+      transform: rotate(-13deg);
+    }
+
+    .gallery-card::after {
+      z-index: -1;
+      width: 38%;
+      height: 70%;
+      border-radius: 60% 40% 60% 40%;
+      background: rgba(255,255,255,0.22);
+      filter: blur(1px);
+      transform: rotate(18deg);
+    }
+
+    .gallery-card:nth-child(1) {
+      background: linear-gradient(145deg, #d5b6c3, #70455b);
+    }
+
+    .gallery-card:nth-child(1)::before {
+      top: 8%;
+      left: 18%;
+    }
+
+    .gallery-card:nth-child(1)::after {
+      top: 16%;
+      right: 18%;
+    }
+
+    .gallery-card:nth-child(2) {
+      background: linear-gradient(145deg, #e6d7c6, #aa885c);
+    }
+
+    .gallery-card:nth-child(2)::before {
+      right: 8%;
+      bottom: -9%;
+    }
+
+    .gallery-card:nth-child(2)::after {
+      top: 8%;
+      left: 15%;
+    }
+
+    .gallery-card:nth-child(3) {
+      background: linear-gradient(135deg, #6e4d5f, #292527);
+    }
+
+    .gallery-card:nth-child(3)::before {
+      top: 14%;
+      right: 12%;
+      border-radius: 50%;
+    }
+
+    .gallery-card:nth-child(3)::after {
+      bottom: 4%;
+      left: 20%;
+      background: rgba(219, 194, 151, 0.28);
+    }
+
+    .gallery-card:nth-child(4) {
+      background: linear-gradient(145deg, #dacbd1, #9c7587);
+    }
+
+    .gallery-card:nth-child(4)::before {
+      bottom: -2%;
+      left: 6%;
+    }
+
+    .gallery-card:nth-child(4)::after {
+      top: 3%;
+      right: 12%;
+    }
+
+    .gallery-card:nth-child(5) {
+      background: linear-gradient(145deg, #e7dbcf, #b19b87);
+    }
+
+    .gallery-card:nth-child(5)::before {
+      top: 1%;
+      left: 7%;
+      border-radius: 50%;
+    }
+
+    .gallery-card:nth-child(5)::after {
+      right: 8%;
+      bottom: 5%;
+      background: rgba(78, 43, 60, 0.16);
+    }
+
+    .gallery-card:nth-child(6) {
+      background: linear-gradient(145deg, #a37b8e, #4d2b3d);
+    }
+
+    .gallery-card:nth-child(6)::before {
+      right: 2%;
+      bottom: -6%;
+    }
+
+    .gallery-card:nth-child(6)::after {
+      top: 8%;
+      left: 14%;
+      background: rgba(255,255,255,0.18);
+    }
+
+    .gallery-caption {
+      position: absolute;
+      right: 16px;
+      bottom: 16px;
+      left: 16px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      padding: 14px 15px;
+      border: 1px solid rgba(255, 255, 255, 0.26);
+      border-radius: 13px;
+      color: #fff;
+      background: rgba(42, 27, 34, 0.54);
+      font-size: 0.68rem;
+      font-weight: 800;
+      letter-spacing: 0.09em;
+      line-height: 1.35;
+      text-transform: uppercase;
+      backdrop-filter: blur(8px);
+    }
+
+    .gallery-caption span:last-child {
+      color: rgba(255,255,255,0.72);
+      font-size: 0.6rem;
+      text-align: right;
+    }
+
+    .gallery-note {
+      margin: 25px 0 0;
+      color: var(--muted);
+      font-size: 0.82rem;
+      text-align: center;
+    }
+
+    /* Booking */
+    .booking {
+      position: relative;
+      overflow: hidden;
+      color: #fff;
+      background: var(--plum-deep);
+    }
+
+    .booking::before {
+      position: absolute;
+      top: -260px;
+      right: -210px;
+      width: 560px;
+      height: 560px;
+      border: 1px solid rgba(220, 200, 164, 0.2);
+      border-radius: 50%;
+      content: "";
+    }
+
+    .booking .eyebrow {
+      color: var(--gold-pale);
+    }
+
+    .booking .section-head .lead {
+      color: rgba(255,255,255,0.68);
+    }
+
+    .steps {
+      display: grid;
+      gap: 14px;
+    }
+
+    .step {
+      position: relative;
+      padding: 29px 26px;
+      border: 1px solid rgba(255,255,255,0.16);
+      border-radius: var(--radius);
+      background: rgba(255,255,255,0.055);
+    }
+
+    .step-number {
+      display: grid;
+      width: 42px;
+      height: 42px;
+      margin-bottom: 24px;
+      place-items: center;
+      border: 1px solid rgba(220, 200, 164, 0.58);
+      border-radius: 50%;
+      color: var(--gold-pale);
+      font-family: var(--serif);
+      font-size: 1.1rem;
+      font-style: italic;
+    }
+
+    .step h3 {
+      color: #fff;
+    }
+
+    .step p {
+      margin-bottom: 0;
+      color: rgba(255,255,255,0.66);
+      font-size: 0.9rem;
+    }
+
+    .booking-action {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 18px 24px;
+      margin-top: 36px;
+    }
+
+    .booking-action small {
+      max-width: 480px;
+      color: rgba(255,255,255,0.58);
+      line-height: 1.45;
+    }
+
+    /* Location */
+    .location-grid {
+      display: grid;
+      align-items: stretch;
+      gap: 26px;
+    }
+
+    .location-copy {
+      padding: 12px 0;
+    }
+
+    .address {
+      margin: 30px 0;
+      padding: 24px 0;
+      border-top: 1px solid var(--line);
+      border-bottom: 1px solid var(--line);
+      font-style: normal;
+    }
+
+    .address strong,
+    .address span {
+      display: block;
+    }
+
+    .address strong {
+      margin-bottom: 6px;
+      font-family: var(--serif);
+      font-size: 1.38rem;
+      font-weight: 500;
+    }
+
+    .address span {
+      color: var(--muted);
+    }
+
+    .map-card {
+      position: relative;
+      min-height: 440px;
+      overflow: hidden;
+      border: 1px solid var(--line);
+      border-radius: var(--radius-lg);
+      background:
+        linear-gradient(28deg, transparent 46%, rgba(114, 71, 95, 0.19) 46% 48%, transparent 48%),
+        linear-gradient(103deg, transparent 58%, rgba(184, 150, 94, 0.34) 58% 60%, transparent 60%),
+        linear-gradient(158deg, transparent 42%, rgba(114, 71, 95, 0.14) 42% 44%, transparent 44%),
+        #eadfd1;
+    }
+
+    .map-card::before,
+    .map-card::after {
+      position: absolute;
+      border: 1px solid rgba(77, 43, 61, 0.14);
+      border-radius: 50%;
+      content: "";
+    }
+
+    .map-card::before {
+      top: -90px;
+      left: -90px;
+      width: 280px;
+      height: 280px;
+    }
+
+    .map-card::after {
+      right: -110px;
+      bottom: -110px;
+      width: 340px;
+      height: 340px;
+    }
+
+    .map-pin {
+      position: absolute;
+      top: 48%;
+      left: 54%;
+      width: 62px;
+      height: 62px;
+      border: 8px solid var(--paper);
+      border-radius: 50% 50% 50% 0;
+      background: var(--plum-deep);
+      box-shadow: 0 16px 34px rgba(57,36,45,0.2);
+      transform: translate(-50%, -50%) rotate(-45deg);
+    }
+
+    .map-pin::after {
+      position: absolute;
+      top: 50%;
+      left: 50%;
+      width: 14px;
+      height: 14px;
+      border-radius: 50%;
+      background: var(--gold-pale);
+      content: "";
+      transform: translate(-50%, -50%);
+    }
+
+    .map-label {
+      position: absolute;
+      right: 22px;
+      bottom: 22px;
+      left: 22px;
+      padding: 18px;
+      border: 1px solid rgba(255,255,255,0.68);
+      border-radius: 16px;
+      background: rgba(255,253,249,0.9);
+      box-shadow: 0 18px 40px rgba(57,36,45,0.11);
+      backdrop-filter: blur(9px);
+    }
+
+    .map-label strong,
+    .map-label span {
+      display: block;
+    }
+
+    .map-label strong {
+      font-family: var(--serif);
+      font-size: 1.2rem;
+      font-weight: 500;
+    }
+
+    .map-label span {
+      margin-top: 4px;
+      color: var(--muted);
+      font-size: 0.78rem;
+    }
+
+    /* FAQ */
+    .faq-layout {
+      display: grid;
+      gap: 44px;
+    }
+
+    .faq-intro h2 {
+      max-width: 580px;
+    }
+
+    .faq-list {
+      border-top: 1px solid var(--line);
+    }
+
+    details {
+      border-bottom: 1px solid var(--line);
+    }
+
+    summary {
+      position: relative;
+      display: flex;
+      min-height: 78px;
+      align-items: center;
+      justify-content: space-between;
+      gap: 20px;
+      padding: 20px 45px 20px 0;
+      cursor: pointer;
+      font-family: var(--serif);
+      font-size: 1.18rem;
+      font-weight: 500;
+      line-height: 1.3;
+      list-style: none;
+    }
+
+    summary::-webkit-details-marker {
+      display: none;
+    }
+
+    summary::before,
+    summary::after {
+      position: absolute;
+      top: 50%;
+      right: 2px;
+      width: 18px;
+      height: 1px;
+      background: var(--plum);
+      content: "";
+      transition: transform 160ms ease;
+    }
+
+    summary::after {
+      transform: rotate(90deg);
+    }
+
+    details[open] summary::after {
+      transform: rotate(0);
+    }
+
+    .faq-answer {
+      max-width: 760px;
+      padding: 0 42px 24px 0;
+      color: var(--muted);
+      font-size: 0.92rem;
+    }
+
+    .faq-answer p {
+      margin-bottom: 0;
+    }
+
+    /* Final CTA */
+    .final-cta {
+      padding: 80px 0;
+      color: #fff;
+      background: var(--charcoal);
+    }
+
+    .final-grid {
+      display: grid;
+      align-items: center;
+      gap: 32px;
+    }
+
+    .final-cta .eyebrow {
+      color: var(--gold-pale);
+    }
+
+    .final-cta h2 {
+      max-width: 800px;
+      margin-bottom: 0;
+    }
+
+    .final-actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px;
+    }
+
+    .final-cta .button--outline {
+      border-color: rgba(255,255,255,0.35);
+      color: #fff;
+    }
+
+    .final-cta .button--outline:hover {
+      background: rgba(255,255,255,0.08);
+    }
+
+    /* Footer */
+    .site-footer {
+      padding: 42px 0 28px;
+      color: #554e51;
+      background: var(--ivory-deep);
+    }
+
+    .footer-grid {
+      display: grid;
+      gap: 34px;
+      padding-bottom: 32px;
+      border-bottom: 1px solid var(--line);
+    }
+
+    .footer-brand .brand {
+      margin-bottom: 16px;
+    }
+
+    .footer-brand p {
+      max-width: 430px;
+      margin-bottom: 0;
+      color: #5f5559;
+      font-size: 0.86rem;
+    }
+
+    .footer-links {
+      display: grid;
+      gap: 10px;
+      align-content: start;
+    }
+
+    .footer-links strong {
+      margin-bottom: 3px;
+      color: var(--charcoal);
+      font-size: 0.68rem;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+    }
+
+    .footer-links a,
+    .footer-links span {
+      width: fit-content;
+      color: #5f5559;
+      font-size: 0.84rem;
+    }
+
+    .footer-bottom {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      gap: 8px 24px;
+      padding-top: 24px;
+      color: #62585c;
+      font-size: 0.72rem;
+    }
+
+    .footer-bottom p {
+      margin-bottom: 0;
+    }
+
+    /* Responsive */
+    @media (min-width: 680px) {
+      .container {
+        width: min(calc(100% - 64px), var(--max));
+      }
+
+      .trust-grid {
+        grid-template-columns: repeat(3, 1fr);
+      }
+
+      .trust-item {
+        padding: 28px 22px;
+        border-right: 1px solid var(--line);
+        border-bottom: 0;
+      }
+
+      .trust-item:first-child {
+        padding-left: 0;
+      }
+
+      .trust-item:last-child {
+        padding-right: 0;
+        border-right: 0;
+      }
+
+      .service-grid,
+      .team-grid {
+        grid-template-columns: repeat(2, 1fr);
+      }
+
+      .gallery-grid {
+        grid-template-columns: repeat(2, 1fr);
+      }
+
+      .gallery-card:nth-child(3) {
+        grid-row: span 2;
+        min-height: 694px;
+      }
+
+      .gallery-card:nth-child(4) {
+        min-height: 430px;
+      }
+
+      .confirmation-panel {
+        grid-template-columns: 1fr auto;
+      }
+
+      .steps {
+        grid-template-columns: repeat(3, 1fr);
+      }
+
+      .footer-grid {
+        grid-template-columns: 1.7fr 1fr 1fr;
+      }
+    }
+
+    @media (min-width: 900px) {
+      .section {
+        padding: 126px 0;
+      }
+
+      .hero {
+        min-height: calc(100vh - 76px);
+        padding: 68px 0 84px;
+      }
+
+      .hero-grid {
+        grid-template-columns: minmax(0, 1.12fr) minmax(400px, 0.88fr);
+        gap: 30px;
+      }
+
+      .section-head {
+        grid-template-columns: minmax(0, 1.25fr) minmax(300px, 0.75fr);
+        align-items: end;
+      }
+
+      .intro-grid {
+        grid-template-columns: minmax(0, 1.45fr) minmax(310px, 0.55fr);
+        gap: 70px;
+      }
+
+      .service-grid {
+        grid-template-columns: repeat(3, 1fr);
+      }
+
+      .service-card:last-child {
+        grid-column: span 3;
+        min-height: 220px;
+      }
+
+      .team-grid {
+        grid-template-columns: repeat(3, 1fr);
+      }
+
+      .gallery-grid {
+        grid-template-columns: 1.1fr 0.9fr 1fr;
+        grid-template-rows: 280px 170px 280px;
+      }
+
+      .gallery-card {
+        min-height: 0 !important;
+      }
+
+      .gallery-card:nth-child(1) {
+        grid-row: 1 / 3;
+      }
+
+      .gallery-card:nth-child(2) {
+        grid-row: 1 / 2;
+      }
+
+      .gallery-card:nth-child(3) {
+        grid-row: 1 / 3;
+      }
+
+      .gallery-card:nth-child(4) {
+        grid-row: 3 / 4;
+      }
+
+      .gallery-card:nth-child(5) {
+        grid-row: 2 / 4;
+      }
+
+      .gallery-card:nth-child(6) {
+        grid-row: 3 / 4;
+      }
+
+      .location-grid {
+        grid-template-columns: minmax(0, 0.82fr) minmax(500px, 1.18fr);
+        gap: 70px;
+      }
+
+      .faq-layout {
+        grid-template-columns: minmax(270px, 0.66fr) minmax(0, 1.34fr);
+        gap: 90px;
+      }
+
+      .faq-intro {
+        position: sticky;
+        top: 116px;
+        align-self: start;
+      }
+
+      .final-grid {
+        grid-template-columns: minmax(0, 1fr) auto;
+      }
+    }
+
+    @media (max-width: 799px) {
+      .menu-button {
+        display: grid;
+        place-items: center;
+      }
+
+      .nav-links {
+        position: absolute;
+        top: calc(100% + 1px);
+        right: 20px;
+        left: 20px;
+        display: none;
+        align-items: stretch;
+        padding: 17px;
+        border: 1px solid var(--line);
+        border-radius: 18px;
+        background: rgba(255, 253, 249, 0.98);
+        box-shadow: var(--shadow);
+      }
+
+      .nav-links.is-open {
+        display: grid;
+      }
+
+      .nav-links a:not(.button) {
+        padding: 10px 6px;
+      }
+
+      .nav-links .button {
+        margin-top: 6px;
+      }
+    }
+
+    @media (max-width: 520px) {
+      .container {
+        width: min(calc(100% - 32px), var(--max));
+      }
+
+      .section {
+        padding: 78px 0;
+      }
+
+      .brand-text {
+        max-width: 118px;
+      }
+
+      .hero {
+        padding-top: 44px;
+      }
+
+      .hero-art {
+        min-height: 455px;
+      }
+
+      .hero-frame {
+        inset: 16px 0 28px 5%;
+      }
+
+      .hero-seal {
+        width: 90px;
+        height: 90px;
+        font-size: 0.88rem;
+      }
+
+      .hero-card {
+        width: 216px;
+        padding: 18px;
+      }
+
+      .hero-card strong {
+        font-size: 1.32rem;
+      }
+
+      .button-row .button,
+      .final-actions .button {
+        width: 100%;
+      }
+
+      .service-card {
+        min-height: 235px;
+      }
+
+      .booking-action .button {
+        width: 100%;
+      }
+
+      .profile-visual {
+        min-height: 330px;
+      }
+
+      .gallery-card {
+        min-height: 310px;
+      }
+
+      .map-card {
+        min-height: 390px;
+      }
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      *,
+      *::before,
+      *::after {
+        scroll-behavior: auto !important;
+        transition-duration: 0.01ms !important;
+      }
+    }
+
+    @media print {
+      .site-header,
+      .button,
+      .menu-button {
+        display: none !important;
+      }
+
+      body {
+        background: #fff;
+      }
+
+      .section {
+        padding: 40px 0;
+      }
+    }
+  </style>
+</head>
+
+<body>
+  <a class="skip-link" href="#main">Skip to main content</a>
+
+  <header class="site-header" id="site-header">
+    <div class="container nav">
+      <a class="brand" href="#top" aria-label="Shear Sensations home">
+        <span class="brand-mark" aria-hidden="true">SS</span>
+        <span class="brand-text">Shear Sensations</span>
+      </a>
+
+      <button class="menu-button" id="menu-button" type="button" aria-expanded="false" aria-controls="nav-links" aria-label="Open navigation">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true">
+          <path d="M4 7h16M4 12h16M4 17h16"/>
+        </svg>
+      </button>
+
+      <nav class="nav-links" id="nav-links" aria-label="Main navigation">
+        <a href="#services">Services</a>
+        <a href="#team">Team</a>
+        <a href="#gallery">Gallery</a>
+        <a href="#visit">Visit</a>
+        <a class="button button--primary" href="https://booksy.com/en-za/35064_shear-sensations_day-spa_55898_winterskloof" target="_blank" rel="noopener noreferrer">Book online <span aria-hidden="true">↗</span></a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="hero" id="top" aria-labelledby="hero-title">
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <p class="eyebrow">Ladies-only · Northdale</p>
+          <h1 id="hero-title">Beauty and self-care, <em>all in one place.</em></h1>
+          <p class="lead">A welcoming, appointment-based destination for hair, nails and considered beauty care in Pietermaritzburg.</p>
+
+          <div class="button-row">
+            <a class="button button--primary" href="https://booksy.com/en-za/35064_shear-sensations_day-spa_55898_winterskloof" target="_blank" rel="noopener noreferrer">
+              Book online
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M7 17 17 7M8 7h9v9"/>
+              </svg>
+            </a>
+            <a class="button button--outline" href="tel:+27686247963">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6A19.79 19.79 0 0 1 2.12 4.18 2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.12.9.33 1.78.62 2.63a2 2 0 0 1-.45 2.11L8 9.73a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.85.29 1.73.5 2.63.62A2 2 0 0 1 22 16.92Z"/>
+              </svg>
+              Call&nbsp;068&nbsp;624&nbsp;7963
+            </a>
+          </div>
+
+          <p class="hero-note">Appointments and live availability are managed through the current Booksy profile.</p>
+        </div>
+
+        <div class="hero-art" role="img" aria-label="Editorial beauty photography placeholder. Replace with approved Shear Sensations photography.">
+          <div class="hero-frame">
+            <span class="art-label">Business-approved photography to be supplied</span>
+          </div>
+          <div class="hero-card" aria-hidden="true">
+            <span>Northdale</span>
+            <strong>Your time, beautifully considered.</strong>
+          </div>
+          <div class="hero-seal" aria-hidden="true">By<br>appointment</div>
+        </div>
+      </div>
+    </section>
+
+    <aside class="trust" aria-label="Business highlights">
+      <div class="container trust-grid">
+        <div class="trust-item">
+          <span class="trust-icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M20 10c0 5-8 12-8 12S4 15 4 10a8 8 0 1 1 16 0Z"/><circle cx="12" cy="10" r="2.5"/>
+            </svg>
+          </span>
+          <span>
+            <strong>Northdale</strong>
+            <small>95 Balhambra Way, Pietermaritzburg</small>
+          </span>
+        </div>
+
+        <div class="trust-item">
+          <span class="trust-icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
+              <rect x="3" y="5" width="18" height="16" rx="2"/><path d="M16 3v4M8 3v4M3 10h18"/><path d="m8.5 15 2 2 5-5"/>
+            </svg>
+          </span>
+          <span>
+            <strong>Appointment-based</strong>
+            <small>Choose a service and available time online</small>
+          </span>
+        </div>
+
+        <div class="trust-item">
+          <span class="trust-icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
+              <path d="m12 2 3.1 6.3 6.9 1-5 4.9 1.2 6.8-6.2-3.2L5.8 21 7 14.2l-5-4.9 6.9-1L12 2Z"/>
+            </svg>
+          </span>
+          <span>
+            <strong>5.0 on Booksy</strong>
+            <small>41 public reviews · checked 30 July 2026</small>
+          </span>
+        </div>
+      </div>
+    </aside>
+
+    <section class="section section--paper" aria-labelledby="welcome-title">
+      <div class="container intro-grid">
+        <div class="intro-copy">
+          <p class="eyebrow">Self-care, made simpler</p>
+          <h2 id="welcome-title">One considered destination for your beauty routine.</h2>
+          <p>From hair and nail appointments to massage and selected beauty service categories, Shear Sensations brings your self-care plans together in one Northdale location.</p>
+          <p>Browse the categories below, then use the live booking profile for current availability. For help choosing a category, call the salon before booking.</p>
+        </div>
+
+        <aside class="editor-note" aria-label="Appointment philosophy">
+          <p>“Make space for yourself—then choose the appointment that fits.”</p>
+        </aside>
+      </div>
+    </section>
+
+    <section class="section" id="services" aria-labelledby="services-title">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <p class="eyebrow">Service categories</p>
+            <h2 id="services-title">Plan the kind of care you need.</h2>
+          </div>
+          <p class="lead">These broad categories reflect current public booking information. Exact treatments, suitability, duration and prices must be confirmed before this website is published.</p>
+        </div>
+
+        <div class="service-grid">
+          <article class="service-card">
+            <span class="service-number">01</span>
+            <h3>Hair</h3>
+            <p>Browse the current booking profile for listed hair appointments and live availability.</p>
+            <span class="service-meta">Treatment details require owner confirmation</span>
+          </article>
+
+          <article class="service-card">
+            <span class="service-number">02</span>
+            <h3>Nails</h3>
+            <p>A dedicated category for current nail appointment options shown on the booking platform.</p>
+            <span class="service-meta">Prices require owner confirmation</span>
+          </article>
+
+          <article class="service-card">
+            <span class="service-number">03</span>
+            <h3>Massage</h3>
+            <p>Explore the current public booking menu for available massage appointment categories.</p>
+            <span class="service-meta">Service details require owner confirmation</span>
+          </article>
+
+          <article class="service-card">
+            <span class="service-number">04</span>
+            <h3>Hydrospa</h3>
+            <p>Hydro-related appointments are publicly listed; consult the salon for the appropriate option.</p>
+            <span class="service-meta">Suitability and details to be confirmed</span>
+          </article>
+
+          <article class="service-card">
+            <span class="service-number">05</span>
+            <h3>Laser hair removal</h3>
+            <p>View the booking platform and contact the salon with questions before choosing an appointment.</p>
+            <span class="service-meta">No outcome or suitability claims made</span>
+          </article>
+
+          <article class="service-card">
+            <span class="service-number">06</span>
+            <h3>Tattoo removal</h3>
+            <p>A current public booking category. Ask the salon about consultation and booking requirements.</p>
+            <span class="service-meta">No outcome or suitability claims made</span>
+          </article>
+
+          <article class="service-card">
+            <span class="service-number">07</span>
+            <h3>Skin rejuvenation</h3>
+            <p>Review available categories online and contact the salon for service-specific information.</p>
+            <span class="service-meta">Treatment details require owner confirmation</span>
+          </article>
+        </div>
+
+        <div class="confirmation-panel">
+          <p><strong>Publishing note:</strong> The owner should approve all service names, descriptions, prices, preparation guidance and availability before launch. The Booksy profile remains the source for live booking information.</p>
+          <a class="text-link" href="https://booksy.com/en-za/35064_shear-sensations_day-spa_55898_winterskloof" target="_blank" rel="noopener noreferrer">View live categories</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section--paper" id="team" aria-labelledby="team-title">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <p class="eyebrow">Meet the team</p>
+            <h2 id="team-title">The people behind your appointment.</h2>
+          </div>
+          <p class="lead">Team names, roles, biographies and portraits will be added only after they have been supplied and approved by the business.</p>
+        </div>
+
+        <div class="team-grid">
+          <article class="profile">
+            <div class="profile-visual" role="img" aria-label="Team portrait placeholder">
+              <span class="placeholder-label">Approved portrait pending</span>
+            </div>
+            <div class="profile-copy">
+              <span>Profile 01</span>
+              <h3>Team profile pending</h3>
+              <p>Name, role and specialist service information to be supplied by Shear Sensations.</p>
+            </div>
+          </article>
+
+          <article class="profile">
+            <div class="profile-visual" role="img" aria-label="Team portrait placeholder">
+              <span class="placeholder-label">Approved portrait pending</span>
+            </div>
+            <div class="profile-copy">
+              <span>Profile 02</span>
+              <h3>Team profile pending</h3>
+              <p>Name, role and specialist service information to be supplied by Shear Sensations.</p>
+            </div>
+          </article>
+
+          <article class="profile">
+            <div class="profile-visual" role="img" aria-label="Team portrait placeholder">
+              <span class="placeholder-label">Approved portrait pending</span>
+            </div>
+            <div class="profile-copy">
+              <span>Profile 03</span>
+              <h3>Team profile pending</h3>
+              <p>Name, role and specialist service information to be supplied by Shear Sensations.</p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="gallery" aria-labelledby="gallery-title">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <p class="eyebrow">The gallery</p>
+            <h2 id="gallery-title">A glimpse of the intended experience.</h2>
+          </div>
+          <p class="lead">Conceptual art direction only. No placeholder represents work performed by Shear Sensations or a client result.</p>
+        </div>
+
+        <div class="gallery-grid">
+          <div class="gallery-card" role="img" aria-label="Placeholder for approved hair styling photography">
+            <div class="gallery-caption"><span>Hair</span><span>Photography placeholder</span></div>
+          </div>
+          <div class="gallery-card" role="img" aria-label="Placeholder for approved nail photography">
+            <div class="gallery-caption"><span>Nails</span><span>Photography placeholder</span></div>
+          </div>
+          <div class="gallery-card" role="img" aria-label="Placeholder for approved salon atmosphere photography">
+            <div class="gallery-caption"><span>The space</span><span>Photography placeholder</span></div>
+          </div>
+          <div class="gallery-card" role="img" aria-label="Placeholder for approved beauty detail photography">
+            <div class="gallery-caption"><span>Beauty</span><span>Photography placeholder</span></div>
+          </div>
+          <div class="gallery-card" role="img" aria-label="Placeholder for approved self-care photography">
+            <div class="gallery-caption"><span>Self-care</span><span>Photography placeholder</span></div>
+          </div>
+          <div class="gallery-card" role="img" aria-label="Placeholder for approved treatment room photography">
+            <div class="gallery-caption"><span>Details</span><span>Photography placeholder</span></div>
+          </div>
+        </div>
+
+        <p class="gallery-note">Replace every gallery panel with original, business-approved photography before publication.</p>
+      </div>
+    </section>
+
+    <section class="section booking" id="booking" aria-labelledby="booking-title">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <p class="eyebrow">Booking made clear</p>
+            <h2 id="booking-title">Your appointment in three simple steps.</h2>
+          </div>
+          <p class="lead">The current Booksy profile manages the service menu, available times and appointment request journey.</p>
+        </div>
+
+        <div class="steps">
+          <article class="step">
+            <span class="step-number">1</span>
+            <h3>Open Booksy</h3>
+            <p>Follow the booking link to the current Shear Sensations profile.</p>
+          </article>
+
+          <article class="step">
+            <span class="step-number">2</span>
+            <h3>Choose your appointment</h3>
+            <p>Review the listed service categories and select an available time.</p>
+          </article>
+
+          <article class="step">
+            <span class="step-number">3</span>
+            <h3>Check your confirmation</h3>
+            <p>Follow the booking platform prompts and keep the confirmation details provided.</p>
+          </article>
+        </div>
+
+        <div class="booking-action">
+          <a class="button button--light" href="https://booksy.com/en-za/35064_shear-sensations_day-spa_55898_winterskloof" target="_blank" rel="noopener noreferrer">
+            Start your booking
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M7 17 17 7M8 7h9v9"/>
+            </svg>
+          </a>
+          <small>You are leaving this concept website for an external booking platform. Current services, prices and times are shown there.</small>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section--paper" id="visit" aria-labelledby="visit-title">
+      <div class="container location-grid">
+        <div class="location-copy">
+          <p class="eyebrow">Visit Shear Sensations</p>
+          <h2 id="visit-title">Find your way to Northdale.</h2>
+          <p class="lead">Plan your route to Balhambra Way and book your appointment before you visit.</p>
+
+          <address class="address">
+            <strong>Shear Sensations</strong>
+            <span>95 Balhambra Way</span>
+            <span>Northdale, Pietermaritzburg, 3201</span>
+          </address>
+
+          <div class="button-row">
+            <a class="button button--primary" href="https://www.google.com/maps/dir/?api=1&amp;destination=95%20Balhambra%20Way%2C%20Northdale%2C%20Pietermaritzburg%2C%203201" target="_blank" rel="noopener noreferrer">
+              Get directions
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M12 22s8-6 8-13a8 8 0 1 0-16 0c0 7 8 13 8 13Z"/><circle cx="12" cy="9" r="2.5"/>
+              </svg>
+            </a>
+            <a class="button button--outline" href="tel:+27686247963">Call&nbsp;before&nbsp;visiting</a>
+          </div>
+        </div>
+
+        <div class="map-card" role="img" aria-label="Stylised map placeholder marking 95 Balhambra Way, Northdale">
+          <span class="map-pin" aria-hidden="true"></span>
+          <div class="map-label">
+            <strong>95 Balhambra Way</strong>
+            <span>Northdale · Pietermaritzburg · 3201</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="faq" aria-labelledby="faq-title">
+      <div class="container faq-layout">
+        <div class="faq-intro">
+          <p class="eyebrow">Helpful details</p>
+          <h2 id="faq-title">Before you book.</h2>
+          <p class="lead">For service-specific questions, use the current booking page or call the salon directly.</p>
+        </div>
+
+        <div class="faq-list">
+          <details>
+            <summary>Is Shear Sensations ladies-only?</summary>
+            <div class="faq-answer">
+              <p>This concept positions Shear Sensations as a ladies-only destination. If you are booking on someone else’s behalf or need clarification, call the salon before making an appointment.</p>
+            </div>
+          </details>
+
+          <details>
+            <summary>Do I need an appointment?</summary>
+            <div class="faq-answer">
+              <p>The salon is presented as appointment-based. Use the Booksy page to review current availability and book before visiting.</p>
+            </div>
+          </details>
+
+          <details>
+            <summary>Where can I see current prices and times?</summary>
+            <div class="faq-answer">
+              <p>Current public services, prices and available booking times are managed on Booksy. They may change, so review the live profile at the time of booking.</p>
+            </div>
+          </details>
+
+          <details>
+            <summary>How do I choose the right service category?</summary>
+            <div class="faq-answer">
+              <p>Review the options on the booking page. If the appropriate category is unclear—or if you have questions about suitability—call Shear Sensations before booking.</p>
+            </div>
+          </details>
+
+          <details>
+            <summary>How should I prepare for my appointment?</summary>
+            <div class="faq-answer">
+              <p>Preparation can vary by service. Follow any instructions supplied during booking and contact the salon if no guidance is shown.</p>
+            </div>
+          </details>
+
+          <details>
+            <summary>Does this page promise treatment results?</summary>
+            <div class="faq-answer">
+              <p>No. Laser hair removal, tattoo removal, skin-rejuvenation and other names are presented only as public service categories. This page makes no medical, suitability or guaranteed-results claims.</p>
+            </div>
+          </details>
+        </div>
+      </div>
+    </section>
+
+    <section class="final-cta" aria-labelledby="final-title">
+      <div class="container final-grid">
+        <div>
+          <p class="eyebrow">Make time for you</p>
+          <h2 id="final-title">Ready to plan your next appointment?</h2>
+        </div>
+        <div class="final-actions">
+          <a class="button button--light" href="https://booksy.com/en-za/35064_shear-sensations_day-spa_55898_winterskloof" target="_blank" rel="noopener noreferrer">Book online <span aria-hidden="true">↗</span></a>
+          <a class="button button--outline" href="tel:+27686247963">Call&nbsp;068&nbsp;624&nbsp;7963</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a class="brand" href="#top" aria-label="Back to top">
+            <span class="brand-mark" aria-hidden="true">SS</span>
+            <span class="brand-text">Shear Sensations</span>
+          </a>
+          <p>A ladies-only, appointment-based hair, nail and beauty destination in Northdale, Pietermaritzburg.</p>
+        </div>
+
+        <div class="footer-links">
+          <strong>Visit</strong>
+          <span>95 Balhambra Way</span>
+          <span>Northdale, Pietermaritzburg</span>
+          <span>3201</span>
+        </div>
+
+        <div class="footer-links">
+          <strong>Contact</strong>
+          <a href="tel:+27686247963">068&nbsp;624&nbsp;7963</a>
+          <a href="https://booksy.com/en-za/35064_shear-sensations_day-spa_55898_winterskloof" target="_blank" rel="noopener noreferrer">Book on Booksy <span aria-hidden="true">↗</span></a>
+          <a href="#faq">Booking FAQ</a>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <p>© 2026 Shear Sensations. All rights reserved.</p>
+        <p>Private concept preview · Business approval required before publication.</p>
+      </div>
+    </div>
+  </footer>
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "BeautySalon",
+    "name": "Shear Sensations",
+    "telephone": "+27 68 624 7963",
+    "url": "https://booksy.com/en-za/35064_shear-sensations_day-spa_55898_winterskloof",
+    "sameAs": [
+      "https://booksy.com/en-za/35064_shear-sensations_day-spa_55898_winterskloof"
+    ],
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "95 Balhambra Way",
+      "addressLocality": "Pietermaritzburg",
+      "addressRegion": "KwaZulu-Natal",
+      "postalCode": "3201",
+      "addressCountry": "ZA"
+    }
+  }
+  </script>
+
+  <script>
+    const header = document.getElementById("site-header");
+    const menuButton = document.getElementById("menu-button");
+    const navLinks = document.getElementById("nav-links");
+
+    const closeMenu = () => {
+      navLinks.classList.remove("is-open");
+      menuButton.setAttribute("aria-expanded", "false");
+      menuButton.setAttribute("aria-label", "Open navigation");
+    };
+
+    menuButton.addEventListener("click", () => {
+      const willOpen = !navLinks.classList.contains("is-open");
+      navLinks.classList.toggle("is-open", willOpen);
+      menuButton.setAttribute("aria-expanded", String(willOpen));
+      menuButton.setAttribute("aria-label", willOpen ? "Close navigation" : "Open navigation");
+    });
+
+    navLinks.addEventListener("click", (event) => {
+      if (event.target.closest("a")) closeMenu();
+    });
+
+    document.addEventListener("keydown", (event) => {
+      if (event.key === "Escape") closeMenu();
+    });
+
+    const setHeaderState = () => {
+      header.classList.toggle("is-scrolled", window.scrollY > 12);
+    };
+
+    setHeaderState();
+    window.addEventListener("scroll", setHeaderState, { passive: true });
+  </script>
+</body>
+</html>
